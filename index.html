@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>陳柏瑜｜個人介紹</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f5f7; color: #20252b;
+      font-family: "Microsoft JhengHei", system-ui, sans-serif; line-height: 1.8; }
+    main { max-width: 720px; margin: 40px auto; padding: 0 20px 32px; }
+    header { text-align: center; padding: 34px 16px 24px; }
+    .avatar { width: 104px; height: 104px; border-radius: 50%; margin: auto;
+      display: grid; place-items: center; background: #242b35; color: white;
+      font-size: 30px; font-weight: bold; border: 5px solid #dce1e7; }
+    h1 { margin: 14px 0 0; font-size: 32px; }
+    header p { color: #626b76; margin: 5px 0; }
+    section { background: white; border: 1px solid #e1e5ea; border-radius: 12px;
+      padding: 20px 26px; margin: 16px 0; }
+    h2 { margin: 0 0 10px; font-size: 21px; border-left: 4px solid #64748b;
+      padding-left: 12px; }
+    p, ul { margin: 8px 0; }
+    a { color: #294b77; font-weight: bold; text-underline-offset: 3px; }
+    footer { text-align: center; color: #626b76; font-size: 14px; padding: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="avatar" aria-hidden="true">柏瑜</div>
+      <h1>陳柏瑜</h1>
+      <p>創經三・創新資訊服務</p>
+    </header>
+    <section>
+      <h2>關於我</h2>
+      <p>大家好，我是陳柏瑜。這學期透過創新資訊服務課程，接觸了 Python、AI 工具及 GitHub，也學習如何製作自己的個人網頁。</p>
+    </section>
+    <section>
+      <h2>興趣與學習主題</h2>
+      <ul>
+        <li>NBA 籃球與馬刺隊賽季分析</li>
+        <li>AI 工具與簡報製作</li>
+        <li>Python 程式設計與小遊戲</li>
+      </ul>
+    </section>
+    <section>
+      <h2>作品與社群</h2>
+      <p>這是我的 GitHub Pages 個人網站，也是本學期的學習成果之一。</p>
+      <p><a id="profile" href="https://github.com/">GitHub</a></p>
+    </section>
+    <footer>陳柏瑜・創新資訊服務期末作業</footer>
+  </main>
+  <script>
+    const host = location.hostname;
+    if (host.endsWith('.github.io')) {
+      document.getElementById('profile').href =
+        'https://github.com/' + host.slice(0, -'.github.io'.length);
+    }
+  </script>
+</body>
+</html>
